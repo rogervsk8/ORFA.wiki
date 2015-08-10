@@ -12,7 +12,9 @@ Para muchas personas la organización de sus facturas suele ser un dolor de cabe
 **Misión:**
 
 Ayudar a los usuarios a organizar sus facturas de manera fácil y amigable, además de ser un soporte para la deducción de impuestos en el Ecuador.
-Visión:
+
+**Visión:**
+
 Ser una herramienta líder en el mercado ecuatoriano para ayudar a sus usuarios en el manejo de sus facturas y en la declaración de impuestos.
 
 **Alcance:**
@@ -20,18 +22,28 @@ Ser una herramienta líder en el mercado ecuatoriano para ayudar a sus usuarios 
 La aplicación se delimita solamente a facturas a nivel nacional.
 
 **Participantes:**
+
 Muenala Jairo
+
 Pastrano Marco
+
 Cuichan Fernando
+
 Vegar Roger
+
 Poaquiza Inti
+
 Sandoval Efrén
+
 Jaramillo Erika
+
 Rodríguez Andrés
+
 Zarabia Omar
 
 
 **Enlaces:**
+
 Página Oficial del proyecto en GitHub
 
 https://github.com/rogervsk8/ORFA/
@@ -42,4 +54,5 @@ https://sourceforge.net/projects/orfa/?source=directory
 
 
 **Licencia:**
+
 GNU General Public License V3.0
